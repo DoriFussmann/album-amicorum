@@ -1388,7 +1388,9 @@
   .rich-text > :first-child {
     margin-top: 0;
   }
-  .key-takeaways {
+  /* Key Takeaways and The Short Answer share one card. */
+  .key-takeaways,
+  .short-answer {
     margin: 0 0 2.5rem;
     padding: 24px 28px;
     border: 1px solid var(--c-border);
@@ -1397,7 +1399,8 @@
     font-size: 16px;
     line-height: 1.65;
   }
-  .key-takeaways h2 {
+  .key-takeaways h2,
+  .short-answer h2 {
     margin: 0 0 12px;
     color: var(--c-accentInk);
     font-family: var(--font-body);
@@ -1406,7 +1409,8 @@
     letter-spacing: var(--eyebrow-tracking);
     text-transform: uppercase;
   }
-  .key-takeaways ul {
+  .key-takeaways ul,
+  .short-answer p {
     margin-bottom: 0;
   }
 

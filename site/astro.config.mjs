@@ -3,7 +3,7 @@ import vercel from "@astrojs/vercel";
 import { defineConfig } from "astro/config";
 import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { rehypeEmitWtsComments, rehypeKeyTakeaways, remarkPreserveWts, seoSitemap } from "seo-core";
+import { rehypeEmitWtsComments, rehypeKeyTakeaways, rehypeShortAnswer, remarkPreserveWts, seoSitemap } from "seo-core";
 import { SITE_URL } from "./src/config/site";
 
 /** Book slugs and visibility, read before Astro's content layer exists. */
@@ -85,7 +85,7 @@ export default defineConfig({
   },
   markdown: {
     remarkPlugins: [remarkPreserveWts],
-    rehypePlugins: [rehypeEmitWtsComments, rehypeKeyTakeaways],
+    rehypePlugins: [rehypeEmitWtsComments, rehypeKeyTakeaways, rehypeShortAnswer],
   },
   integrations: [tailwind(), seoSitemap()],
 });
